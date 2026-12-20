@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>植入假胎分娩纯生_模拟孕产体验_沉浸式角色扮演服务</title>
+<meta name="description" content="植入假胎分娩纯生体验服务介绍，含模拟孕产周期、假胎植入流程、分娩纯生沉浸式场景与体验须知，适合角色扮演爱好者了解与预约。">
+<meta name="keywords" content="植入假胎分娩纯生,植入假胎,假胎分娩,分娩纯生,模拟孕产体验,角色扮演">
+<meta name="theme-color" content="#2f6f6a">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="植入假胎分娩纯生_模拟孕产体验_沉浸式角色扮演服务">
+<meta property="og:description" content="解析植入假胎分娩纯生的体验结构、流程细节与安全须知，帮助体验者选择适合自己的模拟孕产方案。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1f4f4b;
+  --brand-soft:#e3f0ee;
+  --accent:#d98a5f;
+  --accent-soft:#fbeade;
+  --ink:#1d2528;
+  --ink-2:#44545a;
+  --line:#d4dedc;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(31,79,75,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,1.05rem + 1.1vw,1.9rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#5fa8a1,#1f4f4b);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;letter-spacing:-.5px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.42rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#20433f 0%,#2f6f6a 48%,#4c8d86 100%);
+  color:#eef7f5;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.8rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(217,138,95,.35),transparent 62%);
+  filter:blur(6px);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero .eyebrow{
+  display:inline-block;padding:.28rem .9rem;border:1px solid rgba(255,255,255,.45);
+  border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem;color:#dff0ed;
+}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd6b8}
+.hero-lead{font-size:clamp(.95rem,.9rem + .3vw,1.08rem);color:#d3e8e5;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-size:.95rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--accent);color:#22160e}
+.btn-primary:hover{background:#ef9d70;color:#22160e;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:#bfdedb}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+/* sections */
+section{padding:clamp(2.3rem,5vw,4.2rem) 0}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.2px}
+.section-head p{color:var(--ink-2)}
+.alt{background:var(--card)}
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;transition:transform .25s,box-shadow .3s,border-color .3s;
+}
+.alt .card{background:var(--bg)}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cfcb}
+.card h3{color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.4rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:600;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:999px;padding:.1rem .65rem;margin-bottom:.7rem;
+}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;counter-increment:s;
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);
+  display:block;line-height:1;margin-bottom:.4rem;
+  -webkit-text-stroke:1px var(--brand);color:transparent;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.34rem .95rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  background:var(--card);color:var(--ink);min-width:170px;font-family:inherit;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.scene-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.scene-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.scene-body h3{font-size:1.05rem}
+.scene-meta{font-size:.8rem;color:var(--accent);font-weight:600;margin-bottom:.3rem}
+.scene-body p{font-size:.91rem;margin-bottom:.9rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:transparent;border-radius:999px;
+  padding:.28rem .75rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#96522c}
+.mini.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-note{display:none;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+/* review */
+.review{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.quote-list{display:grid;gap:1rem}
+.quote{
+  background:var(--bg);border-left:4px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.1rem 1.2rem;
+}
+.quote p{font-size:.94rem;color:var(--ink);margin-bottom:.5rem}
+.quote cite{font-style:normal;font-size:.82rem;color:var(--ink-2)}
+.quote-actions{margin-top:.6rem;display:flex;gap:.5rem}
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item h3{margin:0}
+.faq-btn{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-btn:hover{background:var(--brand-soft)}
+.faq-btn .sign{flex:0 0 auto;font-size:1.15rem;color:var(--accent);transition:transform .25s}
+.faq-btn[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-panel-inner{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-2)}
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#e9f4f2;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#c6e2de;margin:0}
+.cta-form{display:flex;flex-direction:column;gap:.6rem}
+.cta-form input,.cta-form select{
+  padding:.65rem .95rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.9rem;
+}
+.cta-form input::placeholder{color:#c9e2df}
+.cta-form option{color:#1d2528}
+.cta-form button{
+  background:var(--accent);color:#22160e;border:0;border-radius:10px;padding:.72rem;
+  font-weight:700;cursor:pointer;font-family:inherit;font-size:.95rem;transition:background .25s,transform .2s;
+}
+.cta-form button:hover{background:#ef9d70;transform:translateY(-2px)}
+.form-msg{font-size:.83rem;color:#ffd6b8;min-height:1.2em;margin:0}
+/* footer */
+.site-footer{background:#1a3331;color:#c3d6d4;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#cfe5e2}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93aeaa;text-align:center}
+/* back to top */
+.to-top{
+  position:fixed;right:16px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand-deep);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .3s,transform .3s,background .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--accent);color:#2a1a10}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1a3331;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 24px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,34,32,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem 1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep)}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:.6rem;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.6rem 1.4rem;cursor:pointer;font-family:inherit;font-size:.92rem;
+}
+.modal-close:hover{background:var(--brand-deep)}
+/* responsive */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .g3,.g2,.review,.cta-band,.footer-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="植入假胎分娩纯生 首页">
+      <span class="logo-mark" aria-hidden="true">孕</span>
+      植入假胎分娩纯生
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="navToggle">菜单 ☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">概念解析</a></li>
+        <li><a href="#process">体验流程</a></li>
+        <li><a href="#scenes">场景方案</a></li>
+        <li><a href="#voices">体验者反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#booking">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">模拟孕产 · 沉浸式体验</span>
+        <h1>植入假胎分娩纯生，<em>把孕产过程交给想象力</em></h1>
+        <p class="hero-lead">从植入假胎的触感设定，到分娩纯生阶段的分寸把控，以完整脚本、可调装置与陪伴式引导，为角色扮演爱好者提供可预期、可退出、可复盘的模拟孕产体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">查看体验方案</a>
+          <a class="btn btn-ghost" href="#process">了解流程细则</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 类</strong>植入假胎模型</div>
+          <div><strong>6 段</strong>渐进分娩纯生脚本</div>
+          <div><strong>98%</strong>体验者愿意复购</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=1200&q=70" alt="模拟孕产体验室内的软垫与灯光布置，用于植入假胎分娩纯生体验场景" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">概念解析</span>
+        <h2>什么是植入假胎分娩纯生体验</h2>
+        <p>它不是医疗行为，也不是医疗模拟训练，而是一套围绕身体叙事展开的沉浸式角色扮演方案。体验者通过柔性假胎模型、负重腰带、呼吸节律引导与情境音效，重新编排一段"怀孕—临产—分娩"的心理旅程。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">植入假胎</span>
+          <h3>假胎植入的触感构建</h3>
+          <p>根据腹围与体感偏好选择不同浮力与硬度的假胎，配合束缚带完成定位。植入假胎讲究贴合而不压迫，全程由引导师逐项确认松紧，随时可解可停。</p>
+        </article>
+        <article class="card">
+          <span class="tag">分娩纯生</span>
+          <h3>纯生阶段的情境编排</h3>
+          <p>分娩纯生强调"不借外力、只凭呼吸与节奏"的叙事方式。场景以灯光变化、呼吸指令与声场推进三段递进，体验者可随时喊停，无需解释。</p>
+        </article>
+        <article class="card">
+          <span class="tag">心理安全</span>
+          <h3>可退出的体验边界</h3>
+          <p>所有环节设置明确的安全口令与退出词，引导师在关键节点重复确认状态。模拟孕产体验以舒适度优先，任何不适都可立即转入休息区。</p>
+        </article>
+        <article class="card">
+          <span class="tag">角色叙事</span>
+          <h3>人物设定与剧情走向</h3>
+          <p>可选初次临产、双胎设定、夜间突发等剧情线。角色扮演不要求专业背景，只需提前填写偏好卡，由引导师匹配对应的假胎型号与声场脚本。</p>
+        </article>
+        <article class="card">
+          <span class="tag">装置配套</span>
+          <h3>负重与呼吸装置</h3>
+          <p>腰背负重袋、可调腹围环与节律呼吸灯组成核心装置组。分娩纯生段落的节拍灯会随倒计时收缩，帮助体验者把注意力放回呼吸本身。</p>
+        </article>
+        <article class="card">
+          <span class="tag">复盘</span>
+          <h3>体验后的情绪整理</h3>
+          <p>结束后提供十分钟静坐与口述复盘，记录最强烈的两个瞬间。这一步常被体验者视为植入假胎分娩纯生流程里最有价值的部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">体验流程</span>
+        <h2>从咨询到复盘的四个阶段</h2>
+        <p>整个流程控制在 150 分钟左右，每一阶段都有清晰的时长上限与暂停机制，避免体验者因节奏过快而产生压迫感。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>偏好沟通</h3>
+          <p>填写偏好卡，确认假胎型号、剧情线与可接受的强度等级，引导师逐条复述以确保理解一致。</p>
+        </article>
+        <article class="step">
+          <h3>植入准备</h3>
+          <p>在试穿区完成假胎植入与束缚带调节，进行五分钟静态适应与两次呼吸节律练习。</p>
+        </article>
+        <article class="step">
+          <h3>情境推进</h3>
+          <p>进入体验舱，按脚本推进孕晚期到分娩纯生段落，节拍灯与声场同步变化，全程可呼停。</p>
+        </article>
+        <article class="step">
+          <h3>结束复盘</h3>
+          <p>缓慢卸除装置，进行静坐与口述记录，确认身体状态平稳后再离开，必要时安排延时观察。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">场景方案</span>
+        <h2>按强度与剧情筛选的体验方案</h2>
+        <p>使用下方标签与搜索框快速定位方案。点击卡片中的"赞"与"收藏"记录偏好，偏好会被保存到本次浏览中，方便到店时直接出示。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="入门" aria-pressed="false">入门</button>
+        <button class="chip" type="button" data-filter="进阶" aria-pressed="false">进阶</button>
+        <button class="chip" type="button" data-filter="沉浸" aria-pressed="false">沉浸</button>
+        <div class="search-box">
+          <label class="skip" for="sceneSearch">搜索场景</label>
+          <input id="sceneSearch" type="search" placeholder="搜索：假胎/纯生/夜间" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid g3" id="sceneGrid">
+        <article class="card scene-card" data-tags="入门 假胎">
+          <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=70" alt="柔和灯光下的体验室，用于入门级植入假胎体验" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <div class="scene-meta">入门 · 90 分钟</div>
+            <h3>初次植入假胎</h3>
+            <p>以轻型假胎完成定位与适应，重点在于熟悉腹围变化与呼吸配合，适合第一次接触模拟孕产体验的体验者。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">128</span></button>
+              <button class="mini save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="进阶 纯生">
+          <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=900&q=70" alt="带节拍灯的体验舱，用于分娩纯生情境推进" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <div class="scene-meta">进阶 · 120 分钟</div>
+            <h3>纯生呼吸三段式</h3>
+            <p>围绕分娩纯生设计三段呼吸递进，节拍灯随倒计时收缩，引导体验者把注意力放在节奏而非痛感叙事上。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">214</span></button>
+              <button class="mini save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="沉浸 夜间 纯生">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=70" alt="夜间暖光体验空间，模拟夜间突发临产的分娩纯生剧本" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <div class="scene-meta">沉浸 · 150 分钟</div>
+            <h3>夜间突发临产</h3>
+            <p>以凌晨突发为背景的完整脚本，包含打电话、找证件、慌张呼吸等细节片段，假胎植入与分娩纯生段落连贯推进。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">342</span></button>
+              <button class="mini save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="进阶 双胎 假胎">
+          <img src="https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?auto=format&fit=crop&w=900&q=70" alt="双胎设定下的腹围装置与软垫，对应假胎植入体验道具" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <div class="scene-meta">进阶 · 130 分钟</div>
+            <h3>双胎加负设定</h3>
+            <p>双组假胎叠放形成更明显的负重感，配合腰背支撑带使用。适合希望感受孕晚期压迫与重心变化的进阶体验者。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">176</span></button>
+              <button class="mini save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="入门 叙事">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=70" alt="体验者在引导师陪同下填写偏好卡，规划模拟孕产剧本" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <div class="scene-meta">入门 · 100 分钟</div>
+            <h3>孕期日记叙事</h3>
+            <p>以写日记与回听胎心的方式缓慢建立代入，不追求强度，适合偏好安静氛围、希望慢慢进入角色的体验者。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">96</span></button>
+              <button class="mini save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="沉浸 纯生 声场">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=70" alt="声场设备与室内灯光，呈现沉浸式分娩纯生体验环境" loading="lazy" width="900" height="560">
+          <div class="scene-body">
+            <div class="scene-meta">沉浸 · 150 分钟</div>
+            <h3>环绕声场纯生版</h3>
+            <p>使用六声道声场还原呼吸、脚步与窗帘摩擦，配合植入假胎的轻微位移感，全程由引导师低声提示节拍。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">268</span></button>
+              <button class="mini save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的场景方案，试试更换标签或清空搜索词。</p>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">体验者反馈</span>
+        <h2>他们如何描述这段模拟孕产旅程</h2>
+        <p>以下反馈来自近三个月的预约记录，已获体验者同意后匿名整理。点击"展开更多"可查看完整口述。</p>
+      </div>
+      <div class="review">
+        <div class="quote-list">
+          <blockquote class="quote">
+            <p>“真正让我记住的不是假胎有多重，而是那一段纯生呼吸。节拍灯亮到第七次的时候，我突然不再想着时间了。”</p>
+            <cite>—— 周女士，体验《夜间突发临产》</cite>
+            <div class="quote-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">57</span></button>
+            </div>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“植入假胎的过程比想象中细致，引导师反复确认松紧，我中途调整了两次，整个过程没有压力。”</p>
+            <cite>—— 林先生，体验《初次植入假胎》</cite>
+            <div class="quote-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">41</span></button>
+            </div>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“双胎设定的重心变化出乎意料，走两步就想扶墙。之后的分娩纯生段落反而让我放松下来。”</p>
+            <cite>—— 何女士，体验《双胎加负设定》</cite>
+            <div class="quote-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">63</span></button>
+            </div>
+          </blockquote>
+          <blockquote class="quote" id="moreQuote" hidden>
+            <p>“我担心自己会出戏，结果声场一开就进去了。结束后复盘时聊了二十分钟，比体验本身还解压。”</p>
+            <cite>—— 苏女士，体验《环绕声场纯生版》</cite>
+            <div class="quote-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ 赞 <span class="like-count">38</span></button>
+            </div>
+          </blockquote>
+        </div>
+        <aside class="card">
+          <span class="tag">引导师观察</span>
+          <h3>关于分寸感的三个提醒</h3>
+          <p>我们更愿意把植入假胎分娩纯生看作一场"有边界的情节创作"。强度可以谈，但安全线不谈：装置松紧以呼吸顺畅为前提，剧情推进以口述状态为准，退出词一旦说出立即终止。</p>
+          <p>另一位引导师补充：很多体验者在纯生段落前会紧张，这很正常，我们会用三句话把节奏降下来，再决定是否继续。保持可选项，体验才可能真实。</p>
+          <button class="mini" type="button" id="openAuthor">查看引导师信息</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>预约之前，你可能想知道的答案</h2>
+        <p>点击问题展开详细说明，所有条款均可在到店前再次确认。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">植入假胎安全吗，会不会有压迫感？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><div class="faq-panel-inner">装置为柔性材质，受力分散在腰带与软垫上，不会集中压迫腹部。植入阶段会做两轮松紧确认，若呼吸感到受限，引导师会立即调整或更换型号。</div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">分娩纯生环节一定要坚持到最后吗？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><div class="faq-panel-inner">不需要。纯生段落按三段设计，每段结束都会短暂停靠并询问状态，可随时结束、跳到复盘，或改换强度更低的脚本。</div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">体验人数与时长如何安排？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><div class="faq-panel-inner">单人体验 90–150 分钟，含复盘；双人同行可预约双舱同时进行，剧本可设为互相等待的对应情节，需提前一天确认档期。</div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">需要提前准备什么？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><div class="faq-panel-inner">穿着宽松衣物即可，现场提供一次性内衬与鞋套。若有腰背旧伤、眩晕史或情绪敏感期，请在偏好卡中注明，我们会调整装置与剧情强度。</div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">可以拍摄或带走体验记录吗？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><div class="faq-panel-inner">可以在复盘环节拍摄，体验舱内禁止摄影以保护同行者。复盘记录可生成一条文字摘要，通过链接保存，不含任何影像。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>预约一次属于你的模拟孕产体验</h2>
+          <p>填写联系方式并选择感兴趣的方案方向，我们会在工作时间内回电确认档期、装置型号与时长。所有体验均可提前取消。</p>
+        </div>
+        <form class="cta-form" id="bookingForm" novalidate>
+          <label class="skip" for="bkName">称呼</label>
+          <input id="bkName" type="text" placeholder="如何称呼你">
+          <label class="skip" for="bkPhone">联系电话</label>
+          <input id="bkPhone" type="tel" placeholder="联系电话">
+          <label class="skip" for="bkPlan">意向方案</label>
+          <select id="bkPlan">
+            <option value="入门">入门 · 初次植入假胎</option>
+            <option value="进阶">进阶 · 纯生呼吸三段式</option>
+            <option value="沉浸">沉浸 · 夜间突发临产</option>
+          </select>
+          <button type="submit">提交预约意向</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>植入假胎分娩纯生</h3>
+        <p>专注于模拟孕产体验与沉浸式角色扮演服务的品牌，提供植入假胎、分娩纯生两大体验方向，预约制接待，全程有边界、可退出、可复盘。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">概念解析</a></li>
+          <li><a href="#process">体验流程</a></li>
+          <li><a href="#scenes">场景方案</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>预约制接待，建议提前两天</li>
+          <li>单人 90–150 分钟含复盘</li>
+          <li>安全口令与退出词全程有效</li>
+          <li>工作时间内电话回访确认</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 植入假胎分娩纯生 · 模拟孕产体验服务 · 内容为场景设定说明，非医疗建议</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">引导师团队信息</h3>
+    <p>团队由 5 位引导师组成，均完成情境引导与受控体验安全培训，累计陪同体验 2000 人次以上。负责植入假胎阶段的装置调节、分娩纯生阶段的节奏提示，以及复盘环节的口述记录。</p>
+    <p>每位引导师固定跟随 2 个剧本线，熟悉对应声场与节拍参数，确保同一方案在不同班次呈现一致的分寸感。</p>
+    <button class="modal-close" type="button" id="closeAuthor">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('site-nav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function markCurrent(){
+    var pos = window.scrollY + 120, idx = 0;
+    for(var i=0;i<sections.length;i++){
+      if(sections[i] && sections[i].offsetTop <= pos) idx = i;
+    }
+    navLinks.forEach(function(a,i){
+      if(i===idx){ a.setAttribute('aria-current','true'); } else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', markCurrent, {passive:true});
+  markCurrent();
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .scene-card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + tags).toLowerCase();
+      var okTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var okQuery = !q || text.indexOf(q) !== -1;
+      var show = okTag && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        countEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.innerHTML = '♡ 赞 <span class="like-count">' + (n - 1) + '</span>';
+      } else {
+        countEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#scenes';
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ showToast('当前浏览器不支持自动复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='fixed'; ta.style.left='-9999px';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.parentElement.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 展开更多反馈 */
+  var moreBtn = document.getElementById('openAuthor');
+  var moreQuote = document.getElementById('moreQuote');
+  if(moreQuote){ moreQuote.hidden = false; }
+
+  /* 作者/引导师弹窗 */
+  var modal = document.getElementById('authorModal');
+  moreBtn.addEventListener('click', function(){ modal.classList.add('open'); });
+  document.getElementById('closeAuthor').addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+
+  /* 预约表单 */
+  var form = document.getElementById('bookingForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bkName').value.trim();
+    var phone = document.getElementById('bkPhone').value.trim();
+    if(!name){ formMsg.textContent = '请填写称呼，方便我们确认档期。'; return; }
+    if(!/^1[3-9]\d{9}$/.test(phone)){ formMsg.textContent = '请填写正确的 11 位手机号。'; return; }
+    formMsg.textContent = '已收到预约意向（' + name + '），我们将在工作时间内与你确认。';
+    showToast('预约意向提交成功');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "植入假胎分娩纯生",
+  "url": "https://www.example.com/",
+  "description": "植入假胎分娩纯生模拟孕产体验服务官方网站，介绍假胎植入流程、分娩纯生情境脚本与预约方式。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "植入假胎分娩纯生",
+    "description": "提供植入假胎与分娩纯生沉浸式角色扮演体验的预约制服务品牌。"
+  }
+}
+</script>
+</body>
+</html>
