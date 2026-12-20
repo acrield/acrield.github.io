@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澳门芳草地_澳门芳草地850372com_澳门住宿美食休闲攻略</title>
+<meta name="description" content="澳门芳草地850372com品牌官网，提供澳门芳草地客房预订、餐饮美食、休闲水疗、交通指引与活动资讯，深耕澳门本地，打造舒适精致的城市度假体验。">
+<meta name="keywords" content="澳门芳草地,澳门芳草地850372com,澳门住宿,澳门美食,澳门休闲">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="澳门芳草地_澳门芳草地850372com_澳门住宿美食休闲攻略">
+<meta property="og:description" content="澳门芳草地客房预订、餐饮美食、水疗休闲与活动资讯一站式了解。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23f3e9c8' font-family='serif'%3E芳%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#0d4539;
+  --accent:#c98a2e;
+  --accent-soft:#f2e2c1;
+  --ink:#152024;
+  --ink-2:#3d4b50;
+  --muted:#6b7a7f;
+  --line:#dfe7e5;
+  --bg:#f2f7f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,60,48,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:0 0 .8rem}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem);margin:0 0 .5rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.wrap{width:min(92vw,var(--maxw));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(242,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-2);letter-spacing:.04em}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#f4ecce;display:grid;place-items:center;font-family:serif;font-size:1.15rem;flex:0 0 auto;
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.12em}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;align-items:center;justify-content:center;cursor:pointer;color:var(--brand-2);font-size:1.2rem;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-2)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  background:linear-gradient(rgba(9,45,36,.72),rgba(9,45,36,.72)),
+    url("https://images.unsplash.com/photo-1536599018102-9f803c140fc1?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{font-size:clamp(1.85rem,4vw,2.9rem);margin:0 0 1rem;text-shadow:0 2px 18px rgba(0,0,0,.28)}
+.hero h1 span{color:#f6e2ae}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.18em;
+  text-transform:uppercase;color:#f6e2ae;border:1px solid rgba(246,226,174,.5);border-radius:999px;
+  padding:.25rem .85rem;margin-bottom:1rem;
+}
+.hero p{color:rgba(255,255,255,.88);max-width:46ch;font-size:1.03rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#22303a}
+.btn-primary:hover{background:#dc9c3f;transform:translateY(-2px);box-shadow:0 12px 22px rgba(201,138,46,.32);color:#1a262c}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);color:#fff}
+.btn:focus-visible{outline:3px solid #f6e2ae;outline-offset:3px}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:1.3rem 1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#f6e2ae;font-size:1rem;letter-spacing:.08em;margin-bottom:.7rem}
+.hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:.45rem .9rem;margin:0;font-size:.92rem}
+.hero-card dt{color:rgba(255,255,255,.7)}
+.hero-card dd{margin:0;color:#fff;font-weight:600}
+
+/* section base */
+section{padding:clamp(2.6rem,5vw,4rem) 0}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head .tag{color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.82rem;text-transform:uppercase}
+.section-head h2{color:var(--brand-2)}
+.grid{display:grid;gap:1.2rem}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(15,60,48,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d9d3}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e6efec}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.15rem 1.25rem}
+.card-body p{font-size:.94rem;margin-bottom:.7rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--muted)}
+.chip{
+  display:inline-block;background:var(--bg);border:1px solid var(--line);color:var(--brand-2);
+  border-radius:999px;padding:.12rem .65rem;font-size:.76rem;font-weight:600;
+}
+.chip.gold{background:var(--accent-soft);border-color:#e4cb9a;color:#7a5310}
+
+/* filter tools */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.tab{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand)}
+.tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tab:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.92rem;width:min(52vw,220px);color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.42rem .95rem;font-size:.86rem;
+  font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-2)}
+.filter-note{font-size:.86rem;color:var(--muted);margin:0}
+.empty{grid-column:1/-1;text-align:center;padding:2rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-2);font-size:.96rem}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:1.45rem;height:1.45rem;border-radius:50%;
+  background:var(--accent-soft);color:#7a5310;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+  margin-top:.15rem;
+}
+
+/* stats */
+.stats{background:linear-gradient(120deg,var(--brand-2),var(--brand));color:#fff}
+.stats .grid{gap:1rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#f6e2ae;line-height:1.2}
+.stat span{font-size:.86rem;color:rgba(255,255,255,.8)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--brand-2);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .ico{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item[data-open="true"] .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item[data-open="true"] .faq-a{padding-bottom:1.1rem}
+
+/* engagement */
+.engagement{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rate-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:.8rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:#fff}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);background:var(--brand-2);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(15,60,48,.3);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2)}
+
+/* footer */
+.site-footer{background:var(--brand-2);color:rgba(255,255,255,.82);padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#f6e2ae;font-size:.98rem;letter-spacing:.08em;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:rgba(255,255,255,.78)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:rgba(255,255,255,.85)}
+.site-footer a:hover{color:#f6e2ae}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .6rem}
+  .g-2,.g-3{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+  .header-inner{padding:.55rem 0}
+}
+@media (max-width:520px){
+  .g-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="澳门芳草地 首页">
+      <span class="mark" aria-hidden="true">芳</span>
+      <span>澳门芳草地<small>MACAU FANGCAODI</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌</a></li>
+        <li><a href="#rooms">客房</a></li>
+        <li><a href="#food">餐饮</a></li>
+        <li><a href="#spa">休闲</a></li>
+        <li><a href="#picks">精选</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">澳门本地 · 城市度假</span>
+        <h1 id="heroTitle">澳门芳草地，<span>把慢下来的时光</span>留给每一位来澳门的旅人</h1>
+        <p>澳门芳草地850372com 以澳门半岛的街巷气息为底色，将住宿、餐饮与休闲整合成一段完整的城市体验。清晨的茶香、午后的水疗、夜晚的灯火，都在同一个步行范围之内。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rooms">查看客房与套餐</a>
+          <a class="btn btn-ghost" href="#picks">阅读本地攻略</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="澳门芳草地快速信息">
+        <h3>快速了解澳门芳草地</h3>
+        <dl>
+          <dt>所在区域</dt><dd>澳门半岛老城区步行圈</dd>
+          <dt>主营方向</dt><dd>住宿 · 餐饮 · 水疗休闲</dd>
+          <dt>适合人群</dt><dd>家庭出游、情侣度假、商旅</dd>
+          <dt>入住建议</dt><dd>提前三日规划更从容</dd>
+          <dt>服务时段</dt><dd>全年无休，24小时礼宾</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Brand Story</span>
+        <h2 id="aboutTitle">澳门芳草地：扎根澳门，做一个有温度的城市据点</h2>
+        <p>澳门芳草地的名字来自澳门人对绿意与生活节奏的向往。我们把品牌定位于“可停留的日常”，希望旅人不只在澳门打卡，也能在澳门芳草地找到一处可以安放疲惫的空间。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=60" alt="澳门芳草地客房内的安静休息空间与柔和灯光" loading="lazy" width="900" height="563"></div>
+          <div class="card-body">
+            <h3>空间：克制的松弛感</h3>
+            <p>客房以青绿与暖米色为主调，减少多余装饰，保留充足留白。澳门芳草地希望客人进门后第一感受是安静，而不是被信息淹没。</p>
+            <div class="meta"><span class="chip">环保材质</span><span class="chip">隔音升级</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=60" alt="澳门芳草地餐饮空间里摆放整齐的本地菜肴与餐具" loading="lazy" width="900" height="563"></div>
+          <div class="card-body">
+            <h3>餐饮：回到本地方案</h3>
+            <p>厨房以粤式家常为骨架，加入澳门葡式风味的调味思路。澳门芳草地的菜单不追求复杂技法，而是把食材的新鲜度放在第一位。</p>
+            <div class="meta"><span class="chip">粤式家常</span><span class="chip">葡式风味</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=60" alt="澳门芳草地水疗休闲区中植物环绕的静谧氛围" loading="lazy" width="900" height="563"></div>
+          <div class="card-body">
+            <h3>休闲：城市里的停顿</h3>
+            <p>休闲区把香氛、光照与植物放在同一个设计系统里。澳门芳草地的水疗项目强调节奏，而不是堆砌流程，适合登机前的半天时间。</p>
+            <div class="meta"><span class="chip">香氛水疗</span><span class="chip">半日套餐</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms" aria-labelledby="roomsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Stays</span>
+        <h2 id="roomsTitle">澳门芳草地客房与住宿方案</h2>
+        <p>澳门芳草地的住宿体系围绕“住得舒服、动线顺畅”展开。无论是一晚的转机停留，还是三晚的深度漫游，都能在澳门芳草地找到合适的方案。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=60" alt="澳门芳草地青绿主题双人客房的床铺与窗景" loading="lazy" width="1000" height="625"></div>
+          <div class="card-body">
+            <h3>青绿双人房</h3>
+            <p>面向情侣与双人出行的主力房型，窗边设有一张小工作台，适合处理简单的邮件。澳门芳草地在床头做了阅读灯与插座的一体化设计，夜间使用不必起身找开关。</p>
+            <div class="meta"><span class="chip gold">推荐</span><span class="chip">26㎡</span><span class="chip">含双早</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=60" alt="澳门芳草地家庭房的加床与儿童友好布置" loading="lazy" width="1000" height="625"></div>
+          <div class="card-body">
+            <h3>家庭宽敞房</h3>
+            <p>为带孩子的家庭准备，行李与推车都有明确存放位。澳门芳草地提供儿童拖鞋、防滑垫与低噪音楼层选择，让睡眠质量不被走道声响打断。</p>
+            <div class="meta"><span class="chip">适合亲子</span><span class="chip">34㎡</span><span class="chip">可加床</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=60" alt="澳门芳草地商务单人间中的书桌与柔和照明" loading="lazy" width="1000" height="625"></div>
+          <div class="card-body">
+            <h3>商务单人间</h3>
+            <p>面向短途商旅，房间面积更紧凑，但书桌、网络与洗衣服务一项不少。澳门芳草地可以提前安排早出早餐，方便赶早班船或航班的客人。</p>
+            <div class="meta"><span class="chip">商旅优选</span><span class="chip">20㎡</span><span class="chip">优先早餐</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1000&q=60" alt="澳门芳草地长住套房中的小客厅与绿植" loading="lazy" width="1000" height="625"></div>
+          <div class="card-body">
+            <h3>长住套房</h3>
+            <p>面向停留一周以上的客人，增加小型会客区与简易备餐角。澳门芳草地对长住客人提供每周两次的深度清洁与床品更换，让日常生活保持秩序。</p>
+            <div class="meta"><span class="chip">长住优惠</span><span class="chip">45㎡</span><span class="chip">小厨房</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="food" class="split" aria-labelledby="foodTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1100&q=60" alt="澳门芳草地餐厅出品的粤式家常菜与新鲜食材" loading="lazy" width="1100" height="688">
+      </figure>
+      <div>
+        <span class="tag" style="color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.82rem">Dining</span>
+        <h2 id="foodTitle">澳门芳草地餐饮：把澳门味道做得踏实</h2>
+        <p>澳门芳草地的餐厅不追网红摆盘，而是把“吃得舒服”当成标准。菜单每季微调，保留由本地居民反复验证的几道招牌，同时给新客留出选择空间。</p>
+        <ul class="checklist">
+          <li>早市以粥品与蒸点为起点，七点开始供应，适合早起出发的行程。</li>
+          <li>午市推出快捷套餐，主菜配汤与饮品，控制在四十分钟内完成用餐。</li>
+          <li>晚市加入葡式香肠、海鲜饭与烤鱼等风味，适合多人分享。</li>
+          <li>澳门芳草地为素食客人与忌口客人提供提前定制，需一日前告知。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="spa" aria-labelledby="spaTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Leisure</span>
+        <h2 id="spaTitle">澳门芳草地休闲：水疗、慢跑与街区漫步</h2>
+        <p>澳门芳草地把休闲理解为“城市里的呼吸感”。项目设计尽量简短，避免占满一整天，让客人还有体力去看一场落日、走一段海边步道。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=60" alt="澳门芳草地水疗室中铺好的按摩床与温暖烛光" loading="lazy" width="900" height="563"></div>
+          <div class="card-body">
+            <h3>六十分钟舒缓水疗</h3>
+            <p>以肩颈与腰背为重点，适合长途飞行后的恢复。澳门芳草地使用的是可选择的植物精油，客人可在入住时提前确认气味偏好。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=60" alt="澳门芳草地清晨的慢跑路线沿途街景与绿化" loading="lazy" width="900" height="563"></div>
+          <div class="card-body">
+            <h3>清晨三公里慢跑线</h3>
+            <p>澳门芳草地为客人准备了一张手绘路线图，全程避开主要车流，约三十五分钟。路线上标注了补水点与可休息的树荫位置。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=60" alt="澳门芳草地推荐的街区漫步路线中的老建筑与灯光" loading="lazy" width="900" height="563"></div>
+          <div class="card-body">
+            <h3>街区漫步导览</h3>
+            <p>由澳门芳草地礼宾同事带领，走访附近的老铺、茶室与手信店。每周四与周六下午出发，人数控制在八人以内，保持步行的舒适度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="澳门芳草地服务数据">
+    <div class="wrap">
+      <div class="grid g-4">
+        <div class="stat"><strong>12年</strong><span>深耕澳门本地服务</span></div>
+        <div class="stat"><strong>4类</strong><span>客房与住宿方案</span></div>
+        <div class="stat"><strong>72项</strong><span>餐饮与休闲项目</span></div>
+        <div class="stat"><strong>24h</strong><span>礼宾与前台响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Journal</span>
+        <h2 id="picksTitle">澳门芳草地精选：本地攻略与近期资讯</h2>
+        <p>这里汇集澳门芳草地整理的实用内容，帮助你在出发前就把行程排好。可以用标签筛选，也可以直接搜索关键词。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tabs" role="group" aria-label="内容标签筛选">
+          <button class="tab" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tab" type="button" data-tag="住宿" aria-pressed="false">住宿</button>
+          <button class="tab" type="button" data-tag="美食" aria-pressed="false">美食</button>
+          <button class="tab" type="button" data-tag="交通" aria-pressed="false">交通</button>
+          <button class="tab" type="button" data-tag="活动" aria-pressed="false">活动</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索澳门芳草地内容</label>
+          <input id="searchInput" type="search" placeholder="搜索澳门芳草地攻略关键词" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部内容。</p>
+
+      <div class="grid g-3" id="pickGrid" style="margin-top:1.2rem">
+        <article class="card" data-tags="住宿 交通">
+          <div class="card-body">
+            <h3>从关口到澳门芳草地的三种走法</h3>
+            <p>第一次来澳门芳草地的客人最关心动线。公交适合预算有限、行李不多的行程；出租车省事但高峰需排队；若住在附近，步行反而是最舒服的方式。文章还附了行李较多时的避坑提示。</p>
+            <div class="meta"><span class="chip">住宿</span><span class="chip">交通</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="美食">
+          <div class="card-body">
+            <h3>澳门芳草地周边十家值得绕路的小店</h3>
+            <p>从一碗云吞面到一份蛋挞，澳门芳草地周边的小店大多藏在骑楼与窄巷之间。我们按早、中、晚三个时段整理，并标注了营业时间与是否适合打包。</p>
+            <div class="meta"><span class="chip">美食</span><span class="chip gold">热读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="活动 住宿">
+          <div class="card-body">
+            <h3>澳门芳草地十二月周末活动安排</h3>
+            <p>十二月是澳门行程最密集的月份。澳门芳草地安排了手作香包、街巷摄影与茶点品鉴三场小型活动，均对住客开放，提前一日在前台登记即可参加。</p>
+            <div class="meta"><span class="chip">活动</span><span class="chip">住宿</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="交通">
+          <div class="card-body">
+            <h3>澳门芳草地到机场的时间账</h3>
+            <p>赶早班机的客人常问什么时候出发合适。我们按工作日与周末分别测算了排队、过关与步行时间，并给出两个备选方案，帮助你把路上时间算清楚。</p>
+            <div class="meta"><span class="chip">交通</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="美食 活动">
+          <div class="card-body">
+            <h3>澳门芳草地的季节菜单更新说明</h3>
+            <p>十二月的菜单加入了红薯、白萝卜与海边鱼获，口味偏清甜。澳门芳草地同时在小餐厅增设了热饮专区，夜归的客人可以点一杯姜茶再回房间。</p>
+            <div class="meta"><span class="chip">美食</span><span class="chip">活动</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="住宿">
+          <div class="card-body">
+            <h3>澳门芳草地长住客人的日常清单</h3>
+            <p>长住和短住的需求完全不同。澳门芳草地为长住客人准备了洗衣时段表、附近超市地图与每周清洁安排，让生活节奏尽快稳定下来。</p>
+            <div class="meta"><span class="chip">住宿</span></div>
+          </div>
+        </article>
+        <div class="empty" id="emptyState" hidden>没有找到匹配的内容，试试换一个澳门芳草地的关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="engagement" aria-labelledby="engageTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:.4rem">
+        <span class="tag">Feedback</span>
+        <h2 id="engageTitle">这篇澳门芳草地介绍对你有帮助吗</h2>
+        <p>你的反馈会留在本机浏览器里，方便你下次继续查看；也可以把链接分享给同行的朋友。</p>
+      </div>
+      <div class="rate-row">
+        <button class="mini-btn" type="button" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="mini-btn" type="button" id="favBtn" aria-pressed="false">☆ 收藏澳门芳草地</button>
+        <button class="mini-btn" type="button" id="copyBtn">🔗 复制链接</button>
+        <button class="mini-btn" type="button" id="shareBtn">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">澳门芳草地常见问题</h2>
+        <p>以下问题整理自澳门芳草地前台与线上咨询中最常出现的提问，点击标题可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">澳门芳草地适合带小孩的家庭吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>适合。澳门芳草地的家庭宽敞房提供加床与儿童用品，礼宾同事也可协助推荐附近的亲子去处与用餐选择。携带婴儿车的客人可以在预订时提前说明，我们会安排更易出入的楼层。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">澳门芳草地的早餐供应到几点？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规早餐时段为七点到十点。如果是赶早班船或航班的客人，澳门芳草地可以提前一晚登记，安排打包早餐，避免空腹出行。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">澳门芳草地的水疗需要提前预约吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议提前预约。周末与节假日时段较为紧张，澳门芳草地的六十分钟舒缓水疗最容易排满。淡季工作日当天预约通常也来得及。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">澳门芳草地能否寄存行李与延迟退房？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以寄存行李，退房后当天仍可使用寄存服务。延迟退房视当日房态而定，澳门芳草地会在入住时说明可申请的时间，建议提前与前台沟通。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button">澳门芳草地的街区漫步活动怎么参加？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每周四与周六下午出发，人数控制在八人以内。住店客人可直接在礼宾处登记，澳门芳草地会提前提醒集合时间与步行注意事项。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <span class="tag" style="color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.82rem">Contact</span>
+        <h2>联系澳门芳草地</h2>
+        <p>澳门芳草地全年接待客人，如有住宿、餐饮或活动方面的安排，欢迎提前与我们联络。旺季房源紧张，建议至少提前三日确认行程。</p>
+        <ul class="checklist">
+          <li>地址：澳门半岛老城区步行圈，邻近多处公共交通站点。</li>
+          <li>服务时间：前台与礼宾二十四小时值守，餐厅按早午晚分段供应。</li>
+          <li>预订建议：团体与长住客人可提前沟通，澳门芳草地会给出更合适的方案。</li>
+          <li>官方入口：澳门芳草地850372com 站点可查看最新房源与活动。</li>
+        </ul>
+      </div>
+      <figure style="margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)">
+        <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1100&q=60" alt="澳门芳草地所在街区夜晚的灯光与建筑立面" loading="lazy" width="1100" height="688">
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>澳门芳草地</h3>
+        <p>澳门芳草地850372com 是面向澳门本地与到访旅客的品牌站点，围绕住宿、餐饮与休闲提供实用内容与贴心服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#rooms">客房方案</a></li>
+          <li><a href="#food">餐饮服务</a></li>
+          <li><a href="#spa">休闲项目</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用内容</h3>
+        <ul>
+          <li><a href="#picks">本地攻略</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与到店</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务提示</h3>
+        <ul>
+          <li>24小时礼宾响应</li>
+          <li>家庭与长住友好</li>
+          <li>提前预约更从容</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 澳门芳草地 · 保留所有权利</span>
+      <span>澳门芳草地，专注澳门本地城市度假体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tabs=Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var emptyState=document.getElementById('emptyState');
+  var filterNote=document.getElementById('filterNote');
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'');
+      var text=(card.textContent||'').toLowerCase();
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyState.hidden=shown>0;
+    if(kw!==''){
+      filterNote.textContent='搜索“'+kw+'”，共找到 '+shown+' 条与澳门芳草地相关的内容。';
+    }else if(activeTag!=='all'){
+      filterNote.textContent='已按“'+activeTag+'”筛选，共 '+shown+' 条内容。';
+    }else{
+      filterNote.textContent='当前显示全部内容，共 '+cards.length+' 条。';
+    }
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.setAttribute('aria-pressed','false');});
+      tab.setAttribute('aria-pressed','true');
+      activeTag=tab.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()===''){
+      showToast('请输入澳门芳草地的搜索关键词');
+    }
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''){applyFilter();}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    if(toastTimer)clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var base=128;
+    likeCount.textContent=liked?base+1:base;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.classList.toggle('active',liked);
+    likeBtn.innerHTML=(liked?'👍 已点赞 <span id="likeCount">'+(base+1)+'</span>':'👍 有帮助 <span id="likeCount">'+base+'</span>');
+    likeCount=document.getElementById('likeCount');
+    showToast(liked?'感谢反馈，已记录你的肯定':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('active',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏澳门芳草地':'☆ 收藏澳门芳草地';
+    showToast(faved?'已收藏，下次可直接查看':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){
+      copyBtn.classList.add('active');
+      showToast('链接已复制到剪贴板');
+      setTimeout(function(){copyBtn.classList.remove('active');},1600);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url);done();
+      });
+    }else{
+      fallbackCopy(url);done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    shareBtn.classList.add('active');
+    showToast('分享提示：可直接复制本页链接发送给同行朋友');
+    setTimeout(function(){shareBtn.classList.remove('active');},1600);
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var panel=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var isOpen=item.getAttribute('data-open')==='true';
+      item.setAttribute('data-open',isOpen?'false':'true');
+      btn.setAttribute('aria-expanded',isOpen?'false':'true');
+      panel.style.maxHeight=isOpen?'0':(panel.scrollHeight+24)+'px';
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){a.removeAttribute('aria-current');});
+          var link=navLinks.filter(function(a){return a.getAttribute('href')==='#'+en.target.id;})[0];
+          if(link)link.setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Hotel",
+  "name":"澳门芳草地",
+  "alternateName":"澳门芳草地850372com",
+  "description":"澳门芳草地是面向澳门本地与到访旅客的品牌站点，提供住宿、餐饮、水疗休闲与本地攻略内容。",
+  "address":{"@type":"PostalAddress","addressLocality":"澳门","addressRegion":"澳门半岛","addressCountry":"MO"},
+  "telephone":"+853-85037200",
+  "priceRange":"$$",
+  "url":"https://www.example.com/macau-fangcaodi",
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"24小时礼宾服务","value":true},
+    {"@type":"LocationFeatureSpecification","name":"餐厅与早餐","value":true},
+    {"@type":"LocationFeatureSpecification","name":"水疗休闲","value":true},
+    {"@type":"LocationFeatureSpecification","name":"行李寄存","value":true}
+  ],
+  "publisher":{"@type":"Organization","name":"澳门芳草地","url":"https://www.example.com/macau-fangcaodi"}
+}
+</script>
+</body>
+</html>
